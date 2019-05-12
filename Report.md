@@ -10,7 +10,7 @@ Capacitive touch sensor x5
 Piezo x1
 
 Circuit design:
-![](https://github.com/EdisonXDS/Capacitive-touch/blob/master/Circuit%20Design.png)
+
  
 
 Code:
